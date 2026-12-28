@@ -1,0 +1,8 @@
+{
+  "port": 8124,
+  "maxRooms": 12,
+  "rejoinSeconds": 35,
+  "tdm": { "seconds": 480, "goal": 40, "respawn": 2.5, "shield": 1.5 },
+  "bomb": { "roundSeconds": 105, "buySeconds": 14, "endSeconds": 5, "fuse": 35, "plant": 3, "defuse": 5, "goal": 5 },
+  "training": { "bots": 2, "respawn": 1.5, "infinite": true }
+}

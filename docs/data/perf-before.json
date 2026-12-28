@@ -1,0 +1,125 @@
+{
+  "browser": "159.0.8154.113",
+  "cpu": "12th Gen Intel(R) Core(TM) i7-12700",
+  "ramGiB": 31.7,
+  "start": "2026-12-28T02:39:12.523Z",
+  "results": [
+    {
+      "options": {
+        "quality": 0,
+        "scale": 1,
+        "aa": false,
+        "shadow": 0,
+        "textures": 0,
+        "volume": 0,
+        "showfps": true
+      },
+      "readyMs": 3841,
+      "gpu": "ANGLE (Intel, Intel(R) UHD Graphics 770 (0x00004680) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+      "width": 1920,
+      "height": 1080,
+      "ms": 18000,
+      "frames": 1079,
+      "fps": 59.94,
+      "frameP50": 16.7,
+      "frameP95": 16.8,
+      "frameP99": 16.9,
+      "minPlayers": 10,
+      "medianCalls": 213,
+      "medianTriangles": 257792,
+      "pingP95": 2,
+      "memory": {
+        "geometries": 160,
+        "textures": 42
+      }
+    },
+    {
+      "options": {
+        "quality": 1,
+        "scale": 1,
+        "aa": true,
+        "shadow": 1,
+        "textures": 1,
+        "volume": 0,
+        "showfps": true
+      },
+      "readyMs": 4860,
+      "gpu": "ANGLE (Intel, Intel(R) UHD Graphics 770 (0x00004680) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+      "width": 1920,
+      "height": 1080,
+      "ms": 18017,
+      "frames": 781,
+      "fps": 43.35,
+      "frameP50": 16.7,
+      "frameP95": 33.5,
+      "frameP99": 33.8,
+      "minPlayers": 10,
+      "medianCalls": 192,
+      "medianTriangles": 292818,
+      "pingP95": 11,
+      "memory": {
+        "geometries": 159,
+        "textures": 51
+      }
+    },
+    {
+      "options": {
+        "quality": 2,
+        "scale": 1,
+        "aa": true,
+        "shadow": 2,
+        "textures": 2,
+        "volume": 0,
+        "showfps": true
+      },
+      "readyMs": 2155,
+      "gpu": "ANGLE (Intel, Intel(R) UHD Graphics 770 (0x00004680) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+      "width": 1920,
+      "height": 1080,
+      "ms": 18000,
+      "frames": 680,
+      "fps": 37.78,
+      "frameP50": 33.3,
+      "frameP95": 33.5,
+      "frameP99": 50.1,
+      "minPlayers": 10,
+      "medianCalls": 316,
+      "medianTriangles": 477888,
+      "pingP95": 2,
+      "memory": {
+        "geometries": 175,
+        "textures": 52
+      }
+    },
+    {
+      "options": {
+        "quality": 3,
+        "scale": 1,
+        "aa": true,
+        "shadow": 3,
+        "textures": 3,
+        "volume": 0,
+        "showfps": true
+      },
+      "readyMs": 2174,
+      "gpu": "ANGLE (Intel, Intel(R) UHD Graphics 770 (0x00004680) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+      "width": 1920,
+      "height": 1080,
+      "ms": 18017,
+      "frames": 446,
+      "fps": 24.76,
+      "frameP50": 33.4,
+      "frameP95": 50.2,
+      "frameP99": 66.7,
+      "minPlayers": 10,
+      "medianCalls": 350,
+      "medianTriangles": 849984,
+      "pingP95": 3,
+      "memory": {
+        "geometries": 160,
+        "textures": 51
+      }
+    }
+  ],
+  "errors": []
+}

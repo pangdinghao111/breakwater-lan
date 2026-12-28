@@ -1,0 +1,6 @@
+{
+ "name":"breakwater-lan","private":true,"type":"module","version":"1.0.0",
+ "scripts":{"start":"node server/main.js","test":"node --test tests/*.mjs"},
+ "dependencies":{"ws":"8.18.3"},
+ "devDependencies":{"playwright-core":"1.55.0"}
+}

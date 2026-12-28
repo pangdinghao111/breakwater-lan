@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#10171b"><title>断潮行动 · BREAKWATER</title>
+<link rel="icon" href="/assets/mark.svg">
+<link rel="stylesheet" href="/client/game.css"><link rel="stylesheet" href="/client/hud.css">
+<script type="importmap">{"imports":{"three":"/vendor/three.module.js","three/addons/":"/vendor/addons/"}}</script>
+</head>
+<body>
+<canvas id="world" tabindex="0"></canvas>
+<main id="screen"></main>
+<section id="hud" hidden>
+ <div id="badges"></div>
+ <div id="scope" hidden></div>
+ <div id="smoke"></div><div id="injured"></div><div id="direction"></div><div id="flash"></div>
+ <canvas id="radar" width="360" height="360"></canvas><div id="place"></div>
+ <div id="top"></div><div id="feed"></div>
+ <div id="reticle"><i></i><i></i><i></i><i></i><b></b></div>
+ <div id="hit"></div><div id="action"></div><div id="hint"></div>
+ <div id="health"></div><div id="ammo"></div><div id="slots"></div>
+ <div id="perf"></div><div id="training"></div><div id="death"></div>
+</section>
+<section id="board" hidden></section>
+<section id="panel" hidden></section>
+<div id="toast" role="status"></div>
+<div id="loading"><img src="/assets/mark.svg"><strong>BREAKWATER</strong><span id="progress">正在初始化灯塔港</span><i></i></div>
+<script type="module" src="/client/main.js"></script>
+</body></html>
+

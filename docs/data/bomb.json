@@ -1,0 +1,449 @@
+{
+  "kind": "Headless Chrome, two separate contexts, localhost and local Ethernet",
+  "browser": "159.0.8154.113",
+  "started": "2026-12-28T02:47:15.956Z",
+  "home": "http://127.0.0.1:49324",
+  "peer": "http://192.0.2.1:49324",
+  "view": [
+    1280,
+    720
+  ],
+  "quality": 1,
+  "scale": 1,
+  "goal": 1,
+  "logs": [
+    {
+      "message": "alpha ready",
+      "detail": {
+        "renderer": "ANGLE (Intel, Intel(R) UHD Graphics 770 (0x00004680) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+        "draws": 97
+      },
+      "stamp": "2026-12-28T02:47:20.921Z"
+    },
+    {
+      "message": "bravo ready",
+      "detail": {
+        "renderer": "ANGLE (Intel, Intel(R) UHD Graphics 770 (0x00004680) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+        "draws": 97
+      },
+      "stamp": "2026-12-28T02:47:24.285Z"
+    },
+    {
+      "message": "LAN invite accepted, changed mode, ready reset",
+      "detail": {
+        "room": "QNG32"
+      },
+      "stamp": "2026-12-28T02:47:24.871Z"
+    },
+    {
+      "message": "shopping",
+      "detail": [
+        {
+          "fps": 39,
+          "phase": "buy",
+          "score": [
+            0,
+            0
+          ],
+          "id": 1,
+          "team": 0,
+          "lock": true,
+          "paused": false,
+          "x": 0,
+          "y": 0,
+          "z": 26,
+          "yaw": 0,
+          "pitch": 0,
+          "hp": 100,
+          "weapon": "p1",
+          "kills": 0,
+          "deaths": 0,
+          "head": 0,
+          "shots": 0,
+          "hits": 0,
+          "bomb": true,
+          "armor": 100,
+          "kit": false,
+          "cash": 350,
+          "ammo": 16,
+          "reload": 0,
+          "dead": false,
+          "other": [
+            {
+              "id": 2,
+              "x": 0,
+              "y": 0,
+              "z": -26,
+              "yaw": 3.1416,
+              "pitch": 0,
+              "hp": 100,
+              "weapon": "p1"
+            }
+          ]
+        },
+        {
+          "fps": 42,
+          "phase": "buy",
+          "score": [
+            0,
+            0
+          ],
+          "id": 2,
+          "team": 1,
+          "lock": true,
+          "paused": false,
+          "x": 0,
+          "y": 0,
+          "z": -26,
+          "yaw": 3.1416,
+          "pitch": 0,
+          "hp": 100,
+          "weapon": "p1",
+          "kills": 0,
+          "deaths": 0,
+          "head": 0,
+          "shots": 0,
+          "hits": 0,
+          "bomb": false,
+          "armor": 0,
+          "kit": true,
+          "cash": 600,
+          "ammo": 16,
+          "reload": 0,
+          "dead": false,
+          "other": [
+            {
+              "id": 1,
+              "x": 0,
+              "y": 0,
+              "z": 26,
+              "yaw": 0,
+              "pitch": 0,
+              "hp": 100,
+              "weapon": "p1"
+            }
+          ]
+        }
+      ],
+      "stamp": "2026-12-28T02:47:27.374Z"
+    },
+    {
+      "message": "alpha arrived z23.48",
+      "detail": [
+        0,
+        23.554,
+        50
+      ],
+      "stamp": "2026-12-28T02:47:37.585Z"
+    },
+    {
+      "message": "bravo arrived z-23.48",
+      "detail": [
+        0,
+        -23.554,
+        50
+      ],
+      "stamp": "2026-12-28T02:47:37.586Z"
+    },
+    {
+      "message": "alpha arrived x-10",
+      "detail": [
+        -9.859,
+        23.554,
+        42
+      ],
+      "stamp": "2026-12-28T02:47:39.612Z"
+    },
+    {
+      "message": "bravo arrived x-10",
+      "detail": [
+        -9.865,
+        -23.554,
+        42
+      ],
+      "stamp": "2026-12-28T02:47:39.746Z"
+    },
+    {
+      "message": "alpha arrived z20.6",
+      "detail": [
+        -9.859,
+        20.733,
+        44
+      ],
+      "stamp": "2026-12-28T02:47:40.366Z"
+    },
+    {
+      "message": "bravo arrived z-20.6",
+      "detail": [
+        -9.865,
+        -20.639,
+        44
+      ],
+      "stamp": "2026-12-28T02:47:40.539Z"
+    },
+    {
+      "message": "alpha arrived x-13.91",
+      "detail": [
+        -13.9,
+        20.733,
+        37
+      ],
+      "stamp": "2026-12-28T02:47:41.352Z"
+    },
+    {
+      "message": "bravo arrived x-13.65",
+      "detail": [
+        -13.718,
+        -20.639,
+        45
+      ],
+      "stamp": "2026-12-28T02:47:41.463Z"
+    },
+    {
+      "message": "bravo arrived z-12",
+      "detail": [
+        -13.718,
+        -12.094,
+        41
+      ],
+      "stamp": "2026-12-28T02:47:43.249Z"
+    },
+    {
+      "message": "bravo arrived x-19.72",
+      "detail": [
+        -19.823,
+        -12.094,
+        47
+      ],
+      "stamp": "2026-12-28T02:47:44.579Z"
+    },
+    {
+      "message": "alpha arrived z-2.17",
+      "detail": [
+        -13.9,
+        -2.194,
+        24
+      ],
+      "stamp": "2026-12-28T02:47:46.251Z"
+    },
+    {
+      "message": "bravo arrived z-3.38",
+      "detail": [
+        -19.823,
+        -3.493,
+        49
+      ],
+      "stamp": "2026-12-28T02:47:46.412Z"
+    },
+    {
+      "message": "alpha arrived x-17.15",
+      "detail": [
+        -17.002,
+        -2.194,
+        49
+      ],
+      "stamp": "2026-12-28T02:47:47.073Z"
+    },
+    {
+      "message": "bravo arrived x-17.15",
+      "detail": [
+        -17.19,
+        -3.493,
+        47
+      ],
+      "stamp": "2026-12-28T02:47:47.132Z"
+    },
+    {
+      "message": "A site both arrived",
+      "detail": [
+        {
+          "fps": 49,
+          "phase": "live",
+          "score": [
+            0,
+            0
+          ],
+          "id": 1,
+          "team": 0,
+          "lock": true,
+          "paused": false,
+          "x": -17.002,
+          "y": 0,
+          "z": -2.194,
+          "yaw": 0,
+          "pitch": 0,
+          "hp": 100,
+          "weapon": "p1",
+          "kills": 0,
+          "deaths": 0,
+          "head": 0,
+          "shots": 0,
+          "hits": 0,
+          "bomb": true,
+          "armor": 100,
+          "kit": false,
+          "cash": 350,
+          "ammo": 16,
+          "reload": 0,
+          "dead": false,
+          "other": [
+            {
+              "id": 2,
+              "x": -17.20840629308364,
+              "y": 0,
+              "z": -3.493,
+              "yaw": 3.1416,
+              "pitch": 0,
+              "hp": 100,
+              "weapon": "p1"
+            }
+          ]
+        },
+        {
+          "fps": 47,
+          "phase": "live",
+          "score": [
+            0,
+            0
+          ],
+          "id": 2,
+          "team": 1,
+          "lock": true,
+          "paused": false,
+          "x": -17.19,
+          "y": 0,
+          "z": -3.493,
+          "yaw": 3.1416,
+          "pitch": 0,
+          "hp": 100,
+          "weapon": "p1",
+          "kills": 0,
+          "deaths": 0,
+          "head": 0,
+          "shots": 0,
+          "hits": 0,
+          "bomb": false,
+          "armor": 0,
+          "kit": true,
+          "cash": 600,
+          "ammo": 16,
+          "reload": 0,
+          "dead": false,
+          "other": [
+            {
+              "id": 1,
+              "x": -17.002,
+              "y": 0,
+              "z": -2.194,
+              "yaw": 0,
+              "pitch": 0,
+              "hp": 100,
+              "weapon": "p1"
+            }
+          ]
+        }
+      ],
+      "stamp": "2026-12-28T02:47:47.134Z"
+    },
+    {
+      "message": "device defused and score verified",
+      "detail": [
+        {
+          "fps": 44,
+          "phase": "over",
+          "score": [
+            0,
+            1
+          ],
+          "id": 1,
+          "team": 0,
+          "lock": false,
+          "paused": false,
+          "x": -17.002,
+          "y": 0,
+          "z": -2.194,
+          "yaw": 0,
+          "pitch": 0,
+          "hp": 100,
+          "weapon": "knife",
+          "kills": 0,
+          "deaths": 0,
+          "head": 0,
+          "shots": 0,
+          "hits": 0,
+          "bomb": false,
+          "armor": 100,
+          "kit": false,
+          "cash": 2050,
+          "ammo": 1,
+          "reload": 0,
+          "dead": false,
+          "other": [
+            {
+              "id": 2,
+              "x": -17.19,
+              "y": 0,
+              "z": -3.493,
+              "yaw": 3.1416,
+              "pitch": 0,
+              "hp": 100,
+              "weapon": "p1"
+            }
+          ]
+        },
+        {
+          "fps": 43,
+          "phase": "over",
+          "score": [
+            0,
+            1
+          ],
+          "id": 2,
+          "team": 1,
+          "lock": false,
+          "paused": false,
+          "x": -17.19,
+          "y": 0,
+          "z": -3.493,
+          "yaw": 3.1416,
+          "pitch": 0,
+          "hp": 100,
+          "weapon": "p1",
+          "kills": 0,
+          "deaths": 0,
+          "head": 0,
+          "shots": 0,
+          "hits": 0,
+          "bomb": false,
+          "armor": 0,
+          "kit": true,
+          "cash": 4150,
+          "ammo": 16,
+          "reload": 0,
+          "dead": false,
+          "other": [
+            {
+              "id": 1,
+              "x": -17.002,
+              "y": 0,
+              "z": -2.194,
+              "yaw": 0,
+              "pitch": 0,
+              "hp": 100,
+              "weapon": "knife"
+            }
+          ]
+        }
+      ],
+      "stamp": "2026-12-28T02:47:55.771Z"
+    },
+    {
+      "message": "recovered lobby, mode TDM",
+      "detail": "QNG32",
+      "stamp": "2026-12-28T02:47:56.696Z"
+    }
+  ],
+  "errors": [],
+  "ok": true,
+  "finished": "2026-12-28T02:47:56.696Z"
+}

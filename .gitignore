@@ -1,0 +1,15 @@
+/node_modules/
+/runtime/node.exe
+/.env
+/.env.*
+*.tmp
+*.pid
+*.log
+!/docs/data/test.log
+/.vscode/
+/.idea/
+/playwright-report/
+/test-results/
+/coverage/
+Thumbs.db
+.DS_Store

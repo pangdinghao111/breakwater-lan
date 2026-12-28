@@ -1,0 +1,45 @@
+✔ outputs\Breakwater\tests\browser-bomb.mjs (128.7491ms)
+✔ outputs\Breakwater\tests\browser-dual.mjs (125.2135ms)
+✔ outputs\Breakwater\tests\browser-perf.mjs (125.8291ms)
+✔ outputs\Breakwater\tests\browser-visual.mjs (131.0106ms)
+┌─────────┬───────────────────────────┬──────────┬─────────┐
+│ (index) │ name                      │ distance │ seconds │
+├─────────┼───────────────────────────┼──────────┼─────────┤
+│ 0       │ 'South to mid'            │ 28.23    │ 5.78    │
+│ 1       │ 'North to mid'            │ 28.23    │ 5.78    │
+│ 2       │ 'South to A'              │ 42.47    │ 8.7     │
+│ 3       │ 'North to A'              │ 38.53    │ 7.95    │
+│ 4       │ 'South to B'              │ 46.07    │ 9.42    │
+│ 5       │ 'North to B'              │ 35.33    │ 7.28    │
+│ 6       │ 'A to B'                  │ 47.6     │ 9.83    │
+│ 7       │ 'South stairs to gallery' │ 12.57    │ 2.25    │
+│ 8       │ 'North ramp to gallery'   │ 15.63    │ 3.07    │
+│ 9       │ 'Below gallery'           │ 25.85    │ 5.28    │
+└─────────┴───────────────────────────┴──────────┴─────────┘
+25 spawn pairs shielded, 4 sight lines clear, 25 waypoints accessible at ground height.
+✔ outputs\Breakwater\tests\map.routes.mjs (122.7296ms)
+✔ Legacy IPv4 selection filters loopback, /32 tunnels, APIPA and WSL (2.2329ms)
+✔ Two independent TCP clients run through the map, trade kills, reconnect and restart (19364.9348ms)
+ℹ single host loopback and http://192.0.2.1:63093
+✔ Bomb route A: equipment, dropped device, interrupted plant, kit defuse and side swap (13165.4933ms)
+✔ Single-player training is private, explicitly marks AI, and supports unlimited ammo and grenade lifecycle (2913.469ms)
+✔ Capacity, room isolation, pre-start disconnect, ticket expiry and host recovery (1560.4246ms)
+✔ Bounded historic target rewind and life ID isolation (3.6199ms)
+✔ Three full rounds, overtime objective, explosion, loss bonus and survival inventory (7.1814ms)
+✔ Cadence, max ammo, empty trigger reload, walking stop, and snapshots of hit events (4.07ms)
+✔ HE and flash trajectory, area damage and visual event dispatch (6.4214ms)
+✔ A missing packet does not fire twice, buffer a jump or release a held trigger (1.4666ms)
+✔ All firearms obey magazine and cadence limits with one fresh input each tick (9.0898ms)
+✔ outputs\Breakwater\tests\net-soak.mjs (102.4527ms)
+✔ Opposite input brakes faster than friction. Stance and motion affect precision (2.563ms)
+✔ Vault ceiling and player separation (1.1834ms)
+✔ Crouching moves the head hitbox, no hit on a dead player (0.6868ms)
+✔ Single narrow wooden crate attenuates rifle damage, stone is opaque (0.2283ms)
+ℹ tests 21
+ℹ suites 0
+ℹ pass 21
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 38196.26

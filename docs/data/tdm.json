@@ -1,0 +1,886 @@
+{
+  "kind": "Headless Chrome, two separate contexts, localhost and local Ethernet",
+  "browser": "159.0.8154.113",
+  "started": "2026-12-28T02:46:31.495Z",
+  "home": "http://127.0.0.1:51323",
+  "peer": "http://192.0.2.1:51323",
+  "view": [
+    960,
+    540
+  ],
+  "quality": 0,
+  "scale": 0.8,
+  "goal": 2,
+  "logs": [
+    {
+      "message": "alpha ready",
+      "detail": {
+        "renderer": "ANGLE (Intel, Intel(R) UHD Graphics 770 (0x00004680) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+        "draws": 97
+      },
+      "stamp": "2026-12-28T02:46:35.670Z"
+    },
+    {
+      "message": "bravo ready",
+      "detail": {
+        "renderer": "ANGLE (Intel, Intel(R) UHD Graphics 770 (0x00004680) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+        "draws": 97
+      },
+      "stamp": "2026-12-28T02:46:35.751Z"
+    },
+    {
+      "message": "spawn",
+      "detail": [
+        {
+          "fps": 28,
+          "phase": "live",
+          "score": [
+            0,
+            0
+          ],
+          "id": 1,
+          "team": 0,
+          "lock": true,
+          "paused": false,
+          "x": 0,
+          "y": 0,
+          "z": 26,
+          "yaw": 0,
+          "pitch": 0,
+          "hp": 100,
+          "weapon": "r1",
+          "kills": 0,
+          "deaths": 0,
+          "head": 0,
+          "shots": 0,
+          "hits": 0,
+          "ammo": 30,
+          "reload": 0,
+          "dead": false,
+          "other": [
+            {
+              "id": 2,
+              "x": 0,
+              "y": 0,
+              "z": -26,
+              "yaw": 3.1416,
+              "pitch": 0,
+              "hp": 100,
+              "weapon": "r1"
+            }
+          ]
+        },
+        {
+          "fps": 21,
+          "phase": "live",
+          "score": [
+            0,
+            0
+          ],
+          "id": 2,
+          "team": 1,
+          "lock": true,
+          "paused": false,
+          "x": 0,
+          "y": 0,
+          "z": -26,
+          "yaw": 3.1416,
+          "pitch": 0,
+          "hp": 100,
+          "weapon": "r1",
+          "kills": 0,
+          "deaths": 0,
+          "head": 0,
+          "shots": 0,
+          "hits": 0,
+          "ammo": 30,
+          "reload": 0,
+          "dead": false,
+          "other": [
+            {
+              "id": 1,
+              "x": 0,
+              "y": 0,
+              "z": 26,
+              "yaw": 0,
+              "pitch": 0,
+              "hp": 100,
+              "weapon": "r1"
+            }
+          ]
+        }
+      ],
+      "stamp": "2026-12-28T02:46:37.591Z"
+    },
+    {
+      "message": "tower blocked shot, reloaded",
+      "detail": {
+        "fps": 60,
+        "phase": "live",
+        "score": [
+          0,
+          0
+        ],
+        "id": 1,
+        "team": 0,
+        "lock": true,
+        "paused": false,
+        "x": 0,
+        "y": 0,
+        "z": 26,
+        "yaw": 0,
+        "pitch": 2.1866630523935466e-16,
+        "hp": 100,
+        "weapon": "r1",
+        "kills": 0,
+        "deaths": 0,
+        "head": 0,
+        "shots": 1,
+        "hits": 0,
+        "ammo": 30,
+        "reload": 0,
+        "dead": false,
+        "other": [
+          {
+            "id": 2,
+            "x": 0,
+            "y": 0,
+            "z": -26,
+            "yaw": 3.1416,
+            "pitch": 0,
+            "hp": 100,
+            "weapon": "r1"
+          }
+        ]
+      },
+      "stamp": "2026-12-28T02:46:40.867Z"
+    },
+    {
+      "message": "alpha crossed gate",
+      "detail": {
+        "fps": 21,
+        "phase": "live",
+        "score": [
+          0,
+          0
+        ],
+        "id": 1,
+        "team": 0,
+        "lock": true,
+        "paused": false,
+        "x": -4.289,
+        "y": 0,
+        "z": 9.276,
+        "yaw": 0,
+        "pitch": 2.3166459314098585e-23,
+        "hp": 100,
+        "weapon": "sniper",
+        "kills": 0,
+        "deaths": 0,
+        "head": 0,
+        "shots": 1,
+        "hits": 0,
+        "ammo": 5,
+        "reload": 0,
+        "dead": false,
+        "other": [
+          {
+            "id": 2,
+            "x": -4.161,
+            "y": 0,
+            "z": -9.275,
+            "yaw": 3.1416,
+            "pitch": 0,
+            "hp": 100,
+            "weapon": "sniper"
+          }
+        ]
+      },
+      "stamp": "2026-12-28T02:46:47.229Z"
+    },
+    {
+      "message": "bravo crossed gate",
+      "detail": {
+        "fps": 22,
+        "phase": "live",
+        "score": [
+          0,
+          0
+        ],
+        "id": 2,
+        "team": 1,
+        "lock": true,
+        "paused": false,
+        "x": -4.161,
+        "y": 0,
+        "z": -9.275,
+        "yaw": 3.1416,
+        "pitch": 0,
+        "hp": 100,
+        "weapon": "sniper",
+        "kills": 0,
+        "deaths": 0,
+        "head": 0,
+        "shots": 0,
+        "hits": 0,
+        "ammo": 5,
+        "reload": 0,
+        "dead": false,
+        "other": [
+          {
+            "id": 1,
+            "x": -4.289,
+            "y": 0,
+            "z": 9.276,
+            "yaw": 0,
+            "pitch": 0,
+            "hp": 100,
+            "weapon": "sniper"
+          }
+        ]
+      },
+      "stamp": "2026-12-28T02:46:47.230Z"
+    },
+    {
+      "message": "bravo aim input",
+      "detail": {
+        "dx": 100,
+        "dy": -91,
+        "x": 584,
+        "y": 180,
+        "yaw": 3.1355999999999997
+      },
+      "stamp": "2026-12-28T02:46:47.796Z"
+    },
+    {
+      "message": "alpha aim input",
+      "detail": {
+        "dx": 100,
+        "dy": -91,
+        "x": 584,
+        "y": 180,
+        "yaw": -0.006000000000000005
+      },
+      "stamp": "2026-12-28T02:46:48.696Z"
+    },
+    {
+      "message": "alpha in sight",
+      "detail": {
+        "fps": 60,
+        "phase": "live",
+        "score": [
+          0,
+          0
+        ],
+        "id": 1,
+        "team": 0,
+        "lock": true,
+        "paused": false,
+        "x": -4.289,
+        "y": 0,
+        "z": 9.276,
+        "yaw": -0.006000000000000005,
+        "pitch": -3.229349899894951e-61,
+        "hp": 100,
+        "weapon": "sniper",
+        "kills": 0,
+        "deaths": 0,
+        "head": 0,
+        "shots": 1,
+        "hits": 0,
+        "ammo": 5,
+        "reload": 0,
+        "dead": false,
+        "other": [
+          {
+            "id": 2,
+            "x": -4.161,
+            "y": 0,
+            "z": -9.275,
+            "yaw": 3.1356,
+            "pitch": 0,
+            "hp": 100,
+            "weapon": "sniper"
+          }
+        ]
+      },
+      "stamp": "2026-12-28T02:46:49.104Z"
+    },
+    {
+      "message": "01 score",
+      "detail": [
+        {
+          "fps": 24,
+          "phase": "live",
+          "score": [
+            1,
+            0
+          ],
+          "id": 1,
+          "team": 0,
+          "lock": true,
+          "paused": false,
+          "x": -4.289,
+          "y": 0,
+          "z": 9.276,
+          "yaw": -0.006000000000000005,
+          "pitch": 0.00012593146049666597,
+          "hp": 100,
+          "weapon": "sniper",
+          "kills": 1,
+          "deaths": 0,
+          "head": 1,
+          "shots": 2,
+          "hits": 1,
+          "ammo": 4,
+          "reload": 0,
+          "dead": false,
+          "other": [
+            {
+              "id": 2,
+              "x": -4.161,
+              "y": 0,
+              "z": -9.275,
+              "yaw": 3.1356,
+              "pitch": 0,
+              "hp": 0,
+              "weapon": "p1"
+            }
+          ]
+        },
+        {
+          "fps": 40,
+          "phase": "live",
+          "score": [
+            1,
+            0
+          ],
+          "id": 2,
+          "team": 1,
+          "lock": true,
+          "paused": false,
+          "x": -4.161,
+          "y": 0,
+          "z": -9.275,
+          "yaw": 3.1355999999999997,
+          "pitch": 0,
+          "hp": 0,
+          "weapon": "p1",
+          "kills": 0,
+          "deaths": 1,
+          "head": 0,
+          "shots": 0,
+          "hits": 0,
+          "ammo": 16,
+          "reload": 0,
+          "dead": true,
+          "other": [
+            {
+              "id": 1,
+              "x": -4.289,
+              "y": 0,
+              "z": 9.276,
+              "yaw": -0.006,
+              "pitch": 0.0012833333333333334,
+              "hp": 100,
+              "weapon": "sniper"
+            }
+          ]
+        }
+      ],
+      "stamp": "2026-12-28T02:46:50.673Z"
+    },
+    {
+      "message": "reload preserved player",
+      "detail": {
+        "fps": 4,
+        "phase": "live",
+        "score": [
+          1,
+          0
+        ],
+        "id": 2,
+        "team": 1,
+        "lock": false,
+        "paused": false,
+        "x": 1.65,
+        "y": 0,
+        "z": -27.2,
+        "yaw": 3.1416,
+        "pitch": 0,
+        "hp": 100,
+        "weapon": "sniper",
+        "kills": 0,
+        "deaths": 1,
+        "head": 0,
+        "shots": 0,
+        "hits": 0,
+        "ammo": 5,
+        "reload": 0,
+        "dead": false,
+        "other": [
+          {
+            "id": 1,
+            "x": -4.289,
+            "y": 0,
+            "z": 9.276,
+            "yaw": -0.006,
+            "pitch": 0,
+            "hp": 100,
+            "weapon": "sniper"
+          }
+        ]
+      },
+      "stamp": "2026-12-28T02:46:53.897Z"
+    },
+    {
+      "message": "bravo crossed gate",
+      "detail": {
+        "fps": 60,
+        "phase": "live",
+        "score": [
+          1,
+          0
+        ],
+        "id": 2,
+        "team": 1,
+        "lock": true,
+        "paused": false,
+        "x": -3.842,
+        "y": 0,
+        "z": -9.179,
+        "yaw": 3.1416,
+        "pitch": 0,
+        "hp": 100,
+        "weapon": "sniper",
+        "kills": 0,
+        "deaths": 1,
+        "head": 0,
+        "shots": 0,
+        "hits": 0,
+        "ammo": 5,
+        "reload": 0,
+        "dead": false,
+        "other": [
+          {
+            "id": 1,
+            "x": -4.289,
+            "y": 0,
+            "z": 9.276,
+            "yaw": -0.006,
+            "pitch": 0,
+            "hp": 100,
+            "weapon": "sniper"
+          }
+        ]
+      },
+      "stamp": "2026-12-28T02:47:00.298Z"
+    },
+    {
+      "message": "bravo aim input",
+      "detail": {
+        "dx": 8,
+        "dy": -1,
+        "x": 492,
+        "y": 270,
+        "yaw": 3.1176
+      },
+      "stamp": "2026-12-28T02:47:00.864Z"
+    },
+    {
+      "message": "bravo in sight",
+      "detail": {
+        "fps": 60,
+        "phase": "live",
+        "score": [
+          1,
+          0
+        ],
+        "id": 2,
+        "team": 1,
+        "lock": true,
+        "paused": false,
+        "x": -3.842,
+        "y": 0,
+        "z": -9.179,
+        "yaw": 3.1176,
+        "pitch": 0,
+        "hp": 100,
+        "weapon": "sniper",
+        "kills": 0,
+        "deaths": 1,
+        "head": 0,
+        "shots": 0,
+        "hits": 0,
+        "ammo": 5,
+        "reload": 0,
+        "dead": false,
+        "other": [
+          {
+            "id": 1,
+            "x": -4.289,
+            "y": 0,
+            "z": 9.276,
+            "yaw": -0.006,
+            "pitch": 0,
+            "hp": 100,
+            "weapon": "sniper"
+          }
+        ]
+      },
+      "stamp": "2026-12-28T02:47:01.271Z"
+    },
+    {
+      "message": "02 score",
+      "detail": [
+        {
+          "fps": 57,
+          "phase": "live",
+          "score": [
+            1,
+            1
+          ],
+          "id": 2,
+          "team": 1,
+          "lock": true,
+          "paused": false,
+          "x": -3.842,
+          "y": 0,
+          "z": -9.179,
+          "yaw": 3.1176,
+          "pitch": 0.00015865591404406516,
+          "hp": 100,
+          "weapon": "sniper",
+          "kills": 1,
+          "deaths": 1,
+          "head": 1,
+          "shots": 1,
+          "hits": 1,
+          "ammo": 4,
+          "reload": 0,
+          "dead": false,
+          "other": [
+            {
+              "id": 1,
+              "x": -4.289,
+              "y": 0,
+              "z": 9.276,
+              "yaw": -0.006,
+              "pitch": 0,
+              "hp": 0,
+              "weapon": "p1"
+            }
+          ]
+        },
+        {
+          "fps": 60,
+          "phase": "live",
+          "score": [
+            1,
+            1
+          ],
+          "id": 1,
+          "team": 0,
+          "lock": true,
+          "paused": false,
+          "x": -4.289,
+          "y": 0,
+          "z": 9.276,
+          "yaw": -0.006000000000000005,
+          "pitch": -1.6082409224260699e-18,
+          "hp": 0,
+          "weapon": "p1",
+          "kills": 1,
+          "deaths": 1,
+          "head": 1,
+          "shots": 2,
+          "hits": 1,
+          "ammo": 16,
+          "reload": 0,
+          "dead": true,
+          "other": [
+            {
+              "id": 2,
+              "x": -3.842,
+              "y": 0,
+              "z": -9.179,
+              "yaw": 3.1176,
+              "pitch": 0.0014212121212121211,
+              "hp": 100,
+              "weapon": "sniper"
+            }
+          ]
+        }
+      ],
+      "stamp": "2026-12-28T02:47:02.676Z"
+    },
+    {
+      "message": "alpha crossed gate",
+      "detail": {
+        "fps": 60,
+        "phase": "live",
+        "score": [
+          1,
+          1
+        ],
+        "id": 1,
+        "team": 0,
+        "lock": true,
+        "paused": false,
+        "x": -3.903,
+        "y": 0,
+        "z": 9.18,
+        "yaw": 0,
+        "pitch": 0,
+        "hp": 100,
+        "weapon": "sniper",
+        "kills": 1,
+        "deaths": 1,
+        "head": 1,
+        "shots": 2,
+        "hits": 1,
+        "ammo": 5,
+        "reload": 0,
+        "dead": false,
+        "other": [
+          {
+            "id": 2,
+            "x": -3.842,
+            "y": 0,
+            "z": -9.179,
+            "yaw": 3.1176,
+            "pitch": 0,
+            "hp": 100,
+            "weapon": "sniper"
+          }
+        ]
+      },
+      "stamp": "2026-12-28T02:47:10.346Z"
+    },
+    {
+      "message": "alpha aim input",
+      "detail": {
+        "dx": 102,
+        "dy": -91,
+        "x": 586,
+        "y": 180,
+        "yaw": -0.0040000000000000036
+      },
+      "stamp": "2026-12-28T02:47:11.479Z"
+    },
+    {
+      "message": "alpha in sight",
+      "detail": {
+        "fps": 60,
+        "phase": "live",
+        "score": [
+          1,
+          1
+        ],
+        "id": 1,
+        "team": 0,
+        "lock": true,
+        "paused": false,
+        "x": -3.903,
+        "y": 0,
+        "z": 9.18,
+        "yaw": -0.0040000000000000036,
+        "pitch": 0,
+        "hp": 100,
+        "weapon": "sniper",
+        "kills": 1,
+        "deaths": 1,
+        "head": 1,
+        "shots": 2,
+        "hits": 1,
+        "ammo": 5,
+        "reload": 0,
+        "dead": false,
+        "other": [
+          {
+            "id": 2,
+            "x": -3.842,
+            "y": 0,
+            "z": -9.179,
+            "yaw": 3.1176,
+            "pitch": 0,
+            "hp": 100,
+            "weapon": "sniper"
+          }
+        ]
+      },
+      "stamp": "2026-12-28T02:47:11.880Z"
+    },
+    {
+      "message": "03 score",
+      "detail": [
+        {
+          "fps": 60,
+          "phase": "over",
+          "score": [
+            2,
+            1
+          ],
+          "id": 1,
+          "team": 0,
+          "lock": false,
+          "paused": false,
+          "x": -3.903,
+          "y": 0,
+          "z": 9.18,
+          "yaw": -0.0040000000000000036,
+          "pitch": 0.0066192529467289435,
+          "hp": 100,
+          "weapon": "sniper",
+          "kills": 2,
+          "deaths": 1,
+          "head": 2,
+          "shots": 3,
+          "hits": 2,
+          "ammo": 4,
+          "reload": 0,
+          "dead": false,
+          "other": [
+            {
+              "id": 2,
+              "x": -3.842,
+              "y": 0,
+              "z": -9.179,
+              "yaw": 3.1176,
+              "pitch": 0,
+              "hp": 0,
+              "weapon": "p1"
+            }
+          ]
+        },
+        {
+          "fps": 60,
+          "phase": "over",
+          "score": [
+            2,
+            1
+          ],
+          "id": 2,
+          "team": 1,
+          "lock": false,
+          "paused": false,
+          "x": -3.842,
+          "y": 0,
+          "z": -9.179,
+          "yaw": 3.1176,
+          "pitch": -1.4033419963511094e-18,
+          "hp": 0,
+          "weapon": "p1",
+          "kills": 1,
+          "deaths": 2,
+          "head": 1,
+          "shots": 1,
+          "hits": 1,
+          "ammo": 16,
+          "reload": 0,
+          "dead": true,
+          "other": [
+            {
+              "id": 1,
+              "x": -3.903,
+              "y": 0,
+              "z": 9.18,
+              "yaw": -0.004,
+              "pitch": 0,
+              "hp": 100,
+              "weapon": "sniper"
+            }
+          ]
+        }
+      ],
+      "stamp": "2026-12-28T02:47:13.069Z"
+    },
+    {
+      "message": "rematch verified",
+      "detail": [
+        {
+          "fps": 60,
+          "phase": "live",
+          "score": [
+            0,
+            0
+          ],
+          "id": 1,
+          "team": 0,
+          "lock": false,
+          "paused": false,
+          "x": 0,
+          "y": 0,
+          "z": 26,
+          "yaw": 0,
+          "pitch": 0,
+          "hp": 100,
+          "weapon": "r1",
+          "kills": 0,
+          "deaths": 0,
+          "head": 0,
+          "shots": 0,
+          "hits": 0,
+          "ammo": 30,
+          "reload": 0,
+          "dead": false,
+          "other": [
+            {
+              "id": 2,
+              "x": 0,
+              "y": 0,
+              "z": -26,
+              "yaw": 3.1416,
+              "pitch": 0,
+              "hp": 0,
+              "weapon": "p1"
+            }
+          ]
+        },
+        {
+          "fps": 60,
+          "phase": "live",
+          "score": [
+            0,
+            0
+          ],
+          "id": 2,
+          "team": 1,
+          "lock": false,
+          "paused": false,
+          "x": 0,
+          "y": 0,
+          "z": -26,
+          "yaw": 3.1416,
+          "pitch": 0,
+          "hp": 100,
+          "weapon": "r1",
+          "kills": 0,
+          "deaths": 0,
+          "head": 0,
+          "shots": 0,
+          "hits": 0,
+          "ammo": 30,
+          "reload": 0,
+          "dead": false,
+          "other": [
+            {
+              "id": 1,
+              "x": 0,
+              "y": 0,
+              "z": 26,
+              "yaw": 0,
+              "pitch": 0,
+              "hp": 0,
+              "weapon": "p1"
+            }
+          ]
+        }
+      ],
+      "stamp": "2026-12-28T02:47:13.603Z"
+    }
+  ],
+  "errors": [],
+  "ok": true,
+  "finished": "2026-12-28T02:47:13.603Z"
+}

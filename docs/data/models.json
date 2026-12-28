@@ -1,0 +1,26 @@
+{
+  "renderer": "WebGL 2.0 (OpenGL ES 3.0 Chromium)",
+  "weapons": 12,
+  "views": 1080,
+  "checks": 3240,
+  "geometries": 373,
+  "renders": 15,
+  "visualModelCounts": {
+    "first": {
+      "calls": 30,
+      "triangles": 40626
+    },
+    "near": {
+      "calls": 27,
+      "triangles": 63746
+    },
+    "far": {
+      "calls": 3,
+      "triangles": 2904
+    },
+    "menu": {
+      "calls": 60,
+      "triangles": 93880
+    }
+  }
+}

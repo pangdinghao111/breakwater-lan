@@ -1,0 +1,119 @@
+*{box-sizing:border-box}
+:root{color-scheme:dark;--gold:#ffb232;--gold2:#ffc65b;--blue:#7bdbed;--bg:#10171b;--line:#ecf1f32a;--muted:#b0bdc1;--number:Bahnschrift,"Arial Narrow",Arial,sans-serif;--type:"Microsoft YaHei UI","Microsoft YaHei",sans-serif;font:clamp(13px,1.02vw,17px)/1.4 var(--type);color:#f4f3ed;background:var(--bg)}
+body{margin:0;overflow:hidden;user-select:none}
+[hidden]{display:none!important}
+#world,#screen,#hud,#board,#panel,#loading{position:fixed;inset:0;width:100%;height:100%}
+#world{display:block;outline:0}
+#loading,#board,#panel,.finish,.lobby{display:flex;align-items:center;justify-content:center}
+#loading{z-index:10;background:#11191c;flex-direction:column;gap:1rem}
+#loading img{width:6rem}
+#loading strong,.brand strong{font:italic 900 2em/1 Impact,var(--number);letter-spacing:.045em}
+#loading i{height:2px;width:14rem;background:linear-gradient(90deg,#644e27,var(--gold),#644e27);background-size:200%;animation:pulse 1s infinite alternate}
+@keyframes pulse{to{background-position:100% 0}}
+button,input,select{font:inherit;color:inherit;border:0;outline:none;border-radius:0}
+button{cursor:pointer;display:inline-flex;align-items:center;justify-content:center;gap:.8em;background:#344045c4;min-height:3.1em;padding:.72em 1.5em;font-weight:700;transition:background .15s,color .15s,transform .15s}
+button:hover,button:focus-visible,.chosen{background:#506066;color:white}
+button:active{transform:scale(.98)}
+button:focus-visible,input:focus-visible,select:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
+button svg{width:1.25em;height:1.25em}
+.primary{background:var(--gold);color:#191c1e}
+.primary:hover,.primary:focus-visible{background:#ffd27f;color:#111}
+button.inline{background:none;padding:0;min-height:2em;font-size:1em;color:inherit;font-weight:500;gap:.6em}
+button.inline:hover{color:var(--gold)}
+.slim{padding:.46em .9em;min-height:2.1em;font-size:.92em}
+input,select{min-width:0;background:#0d1419b8;padding:.74rem 1rem;border-bottom:1px solid #ffffff60;user-select:text}
+input::placeholder{color:#c2c9cb}
+select{cursor:pointer}
+input[type=range]{accent-color:var(--gold);padding:0}
+h1,h2,h3,p{margin:0}
+p{color:var(--muted);line-height:1.65}
+small{font-size:.89rem;color:var(--muted);font-weight:400}
+h2{font-size:2.08rem;letter-spacing:.06em;line-height:1.26}
+header,footer,.brand,.share,.small,.nick,.flag,.roomtop,.settingsrow,.team h3,.roomactions,.bottom,.member,.codebar,.listtop,.bank{display:flex;align-items:center;gap:1em}
+header,footer,.settingsrow,.listtop,.roomtop,.bank{justify-content:space-between}
+.home{background:linear-gradient(90deg,#091116f7 0%,#0b141aec 17%,#0d151add 26%,#11181b75 43%,transparent 64%),linear-gradient(0deg,#091218ec,transparent 25%),linear-gradient(180deg,#1016195e,transparent 15%)}
+.menu{position:absolute;left:7vw;top:47%;transform:translateY(-50%);width:clamp(270px,25vw,465px);animation:arrive .4s ease-out}
+@keyframes arrive{from{opacity:0;margin-left:-1.8rem}}
+.brand{gap:.8rem;color:var(--gold)}
+.brand img{height:2.12rem}
+.brand strong{font-size:1.92rem;letter-spacing:.06em}
+.menu h1{font-size:clamp(54px,5.65vw,112px);font-weight:1000;letter-spacing:.06em;line-height:1.27;margin:.6rem 0 4.6vh;transform:skew(-8deg);white-space:nowrap;text-shadow:0 8px 28px #0005}
+.menu nav{display:grid;gap:.52rem;margin:1.1rem 0 2.1rem}
+nav button{width:100%;font-size:1.38em;justify-content:flex-start;gap:1.2em;letter-spacing:.1em;padding:.85em 1.15em;border-left:3px solid #b3c8cb55;background:linear-gradient(95deg,#34444cec,#35404999);backdrop-filter:blur(12px)}
+nav .primary{border:0;background:linear-gradient(98deg,#ffb232,#ffbd4e 83%,#f4a724);clip-path:polygon(0 0,100% 0,100% 72%,95% 100%,0 100%);color:#182028}
+nav .primary svg:last-child{margin-left:auto}
+nav button:hover{transform:translateX(.42rem);border-color:var(--gold)}
+.nick{color:#c2cccf;border-bottom:1px solid #fff5}
+.nick input{background:none;flex:1;border:0;color:white;padding-left:.1em;font-size:1.09rem}
+.nick svg{margin-left:.48rem;width:1.38em}
+.small{gap:2.4rem;color:#c6d0d2;justify-content:flex-start}
+.flag{position:absolute;right:4.4vw;top:4.5vh;background:#10191caa;font-size:.88rem;gap:.68rem;padding:.48em 1em}
+.flag i{width:.58rem;height:.58rem;border-radius:50%;background:#9beba7;box-shadow:0 0 12px #80dc8fab}
+footer{position:absolute;left:7vw;right:4.5vw;bottom:4.5vh}
+.share{gap:.84em;color:#d3dadd;font:1.04rem var(--number)}
+.share button{font:.93rem var(--type);border-left:1px solid #ffffff47;padding-left:1.1em;color:var(--gold2)}
+.share>svg{width:1.18em}
+.mapname{font:1em var(--number);letter-spacing:.15em;text-align:right;color:#e6e8e8}
+.mapname b{font:700 1.36em var(--type);letter-spacing:.22em;color:white;margin-right:.65em}
+.lobby,.finish,#board,#panel{background:#071116bf;backdrop-filter:blur(10px)}
+.lobby>header{position:absolute;left:5vw;right:5vw;top:4vh}
+.room{width:min(78vw,1170px);margin-top:5vh}
+.roomtop h2{margin-top:.4rem}
+.roomtop small{color:var(--gold2);font:1.05rem var(--number)}
+.settingsrow{margin:2.5vh 0 1.4vh;border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:.8em 0}
+.settingsrow button{min-height:2.25em;padding:.58em 1.5em;background:#1a252c}
+.settingsrow button.chosen{background:#dfedec;color:#142128}
+.teams{display:grid;grid-template-columns:1fr 1fr;gap:1.2rem}
+.t0{--team:var(--gold2);color:var(--team)}.t1{--team:var(--blue);color:var(--team)}
+.team{background:#0d161bd6;border-top:3px solid var(--team)}
+.team h3{padding:.86em 1em;background:linear-gradient(118deg,color-mix(in srgb,var(--team) 16%,transparent),transparent);font-size:1.23em}
+.team h3 button,.member span,.roomactions span{margin-left:auto}
+.member{border-top:1px solid var(--line);height:clamp(2.85rem,6vh,4.75rem);padding:0 1.25em;color:#eef1ee}
+.member svg{color:var(--team)}
+.member span,.vacant{color:#97a6aa;font-size:.94rem}
+.member .ok{color:#9beaaf}.member.mine{background:#fff1}.vacant{color:#829196;justify-content:center}
+.roomactions,.bottom{justify-content:flex-end;margin-top:2.5vh}
+.roomactions span,.bottom small{margin-right:auto;margin-left:0;color:#c3cdcf}
+.roomactions button{min-width:9rem}
+#panel,#board{z-index:3;backdrop-filter:blur(6px);background:#060e13ad}
+article{width:min(92vw,32rem);max-height:94vh;overflow:auto;padding:2rem;background:linear-gradient(135deg,#202d34f7,#121b20fd);box-shadow:0 16px 70px #0006;border-top:3px solid var(--gold);display:grid;gap:1rem;animation:reveal .2s ease-out}
+@keyframes reveal{from{opacity:0;transform:translateY(10px)}}
+article header{margin-bottom:.65rem}
+article label{display:flex;gap:1em;align-items:center;color:#d5dfe1}
+article label select,article label input{flex:1}
+.rooms{width:min(92vw,47rem)}
+.codebar input{flex:1;text-transform:uppercase}
+.listtop{margin-top:.8rem;color:var(--gold2)}
+#rooms{max-height:40vh;overflow:auto}
+.roomitem{width:100%;display:grid;grid-template-columns:1.3fr 1fr auto auto;text-align:left;margin-bottom:.5em;padding:.9em 1em}
+.roomitem span{color:#ced8db;font-weight:400;font-size:.89rem}
+.settings,.buy,.results{width:min(94vw,70rem)}
+.columns{display:grid;grid-template-columns:1fr 1.1fr;gap:3rem}
+.columns>div{display:grid;gap:.56rem;align-content:start}
+.columns label{display:grid;grid-template-columns:6em 1fr auto;min-height:2.7rem}
+.columns output{font:1em var(--number);min-width:2em}
+.columns p{font-size:.89em}
+.bindings{display:grid;grid-template-columns:repeat(3,1fr);gap:.3rem}
+.bindings button{font-size:.8rem;padding:.45rem .56rem;justify-content:space-between;font-weight:400}
+.bindings b,.bank{color:var(--gold2)}
+.inventory{display:grid;grid-template-columns:repeat(4,1fr);gap:.58rem}
+.inventory button{display:grid;gap:.24em;justify-content:stretch;align-content:start;min-height:7.8em;text-align:left;background:linear-gradient(148deg,#29363d,#36464c);overflow:hidden}
+.inventory button{position:relative;grid-template-columns:1fr auto;align-items:center;padding:.73em .96em}
+.inventory button img,.inventory button span.gearIcon{display:block;grid-column:1/3;text-align:center;line-height:1;width:100%;height:clamp(2.4rem,6.2vh,5.5rem);object-fit:contain;filter:drop-shadow(0 3px 4px #07101588)}
+.inventory button span.gearIcon{font-size:clamp(2.4rem,6.2vh,5.5rem);min-height:0;color:#a3b2b5}
+.inventory button b,.inventory button small{grid-column:1/3}
+.inventory button:hover{background:#4a5353;box-shadow:inset 0 -2px var(--gold)}
+.inventory b{font-size:1.08em}.inventory span{color:#c0cdce;font-weight:400;font-size:.77em;min-height:1.3em}
+.inventory em{font-size:.9rem;font-style:normal;text-align:right;color:var(--gold2)}
+.inventory .owned{background:linear-gradient(148deg,#273438,#314147);box-shadow:inset 0 2px #94c4bc66}.owned em{color:#9dd7c8}
+.rank{display:grid;grid-template-columns:3em 1fr 2.2fr .8fr .8fr 1fr 1fr;gap:1em;align-items:center;padding:.61em 1em;background:#a3b6c00c;border-bottom:1px solid var(--line);min-height:2.8em}
+.rank span:nth-last-child(-n+4){text-align:center;font-family:var(--number)}
+.rank.labels{color:var(--muted);background:none;font-size:.94rem}.rank.marked{background:#e3ad4721;box-shadow:inset 3px 0 var(--gold)}
+.results{gap:0}.results header{padding-bottom:1.1em;border-bottom:1px solid var(--line)}
+.results h2{margin-top:.25em}
+.results strong{font:700 3rem var(--number)}
+#toast{z-index:8;position:fixed;top:12vh;left:50%;transform:translateX(-50%);background:#0a1419ef;border-left:3px solid var(--gold);box-shadow:0 5px 20px #0005;padding:.8em 1.4em;opacity:0;transition:opacity .22s;pointer-events:none}
+#toast.on{opacity:1}
+@media(max-height:690px){:root{font-size:12px}.room{margin-top:6vh}.brand strong{font-size:1.55rem}.menu h1{font-size:8.8vh;margin-bottom:3vh}.menu nav{margin-bottom:3vh}.roomtop h2{font-size:1.6em}nav button{min-height:0;padding:.64em 1em}.team h3{padding:.5em}.member{height:5.7vh}article{padding:1.3rem}}
+@media(max-width:760px){.columns{grid-template-columns:1fr;gap:.7rem}.teams{grid-template-columns:1fr}.room{width:94vw;max-height:80vh;overflow:auto}.inventory{grid-template-columns:1fr 1fr}.mapname,.flag,.vacant{display:none}.share{font-size:.9rem}.roomtop,.roomactions{flex-wrap:wrap}.menu{left:5vw}.menu h1{font-size:3.8rem}.rank{gap:.25em;font-size:.82rem}.rank.labels{font-size:.78em}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}

@@ -1,0 +1,152 @@
+{
+  "fixture": "10 Node WebSocket clients, localhost, no renderer",
+  "start": "2026-12-28T02:48:05.646Z",
+  "elapsed": 155.005,
+  "seconds": 155,
+  "frames": 46620,
+  "sent": 94649,
+  "bytes": 85550010,
+  "closed": 0,
+  "kills": 159,
+  "shots": 7942,
+  "errors": [],
+  "matches": [
+    "40-5",
+    "19-40",
+    "40-12"
+  ],
+  "samples": [
+    {
+      "elapsed": 15.011,
+      "rssMB": 62.9,
+      "hz": 60.02,
+      "p50ms": 0.95,
+      "p95ms": 3.22,
+      "players": 10,
+      "frames": 4620,
+      "kills": 13,
+      "shots": 804,
+      "closed": 0
+    },
+    {
+      "elapsed": 30.014,
+      "rssMB": 62.9,
+      "hz": 60.01,
+      "p50ms": 1.21,
+      "p95ms": 4.54,
+      "players": 10,
+      "frames": 9120,
+      "kills": 35,
+      "shots": 1511,
+      "closed": 0
+    },
+    {
+      "elapsed": 45.023,
+      "rssMB": 69.1,
+      "hz": 60.01,
+      "p50ms": 0.78,
+      "p95ms": 1.41,
+      "players": 10,
+      "frames": 13620,
+      "kills": 51,
+      "shots": 2362,
+      "closed": 0
+    },
+    {
+      "elapsed": 60.034,
+      "rssMB": 69.3,
+      "hz": 60,
+      "p50ms": 0.9,
+      "p95ms": 1.57,
+      "players": 10,
+      "frames": 18120,
+      "kills": 63,
+      "shots": 3048,
+      "closed": 0
+    },
+    {
+      "elapsed": 75.045,
+      "rssMB": 69.5,
+      "hz": 60,
+      "p50ms": 0.78,
+      "p95ms": 2.8,
+      "players": 10,
+      "frames": 22630,
+      "kills": 74,
+      "shots": 3877,
+      "closed": 0
+    },
+    {
+      "elapsed": 90.053,
+      "rssMB": 69.9,
+      "hz": 60,
+      "p50ms": 0.93,
+      "p95ms": 1.88,
+      "players": 10,
+      "frames": 27130,
+      "kills": 98,
+      "shots": 4532,
+      "closed": 0
+    },
+    {
+      "elapsed": 105.08,
+      "rssMB": 70,
+      "hz": 60,
+      "p50ms": 0.86,
+      "p95ms": 2.78,
+      "players": 10,
+      "frames": 31650,
+      "kills": 110,
+      "shots": 5369,
+      "closed": 0
+    },
+    {
+      "elapsed": 120.087,
+      "rssMB": 70.1,
+      "hz": 60.01,
+      "p50ms": 1.04,
+      "p95ms": 1.74,
+      "players": 10,
+      "frames": 36150,
+      "kills": 119,
+      "shots": 6175,
+      "closed": 0
+    },
+    {
+      "elapsed": 135.093,
+      "rssMB": 70.5,
+      "hz": 60,
+      "p50ms": 0.95,
+      "p95ms": 1.53,
+      "players": 10,
+      "frames": 40650,
+      "kills": 134,
+      "shots": 6905,
+      "closed": 0
+    },
+    {
+      "elapsed": 150.104,
+      "rssMB": 60,
+      "hz": 60.01,
+      "p50ms": 1.1,
+      "p95ms": 2.69,
+      "players": 10,
+      "frames": 45160,
+      "kills": 156,
+      "shots": 7677,
+      "closed": 0
+    },
+    {
+      "elapsed": 154.99,
+      "rssMB": 63.6,
+      "hz": 60,
+      "p50ms": 0.62,
+      "p95ms": 0.93,
+      "players": 10,
+      "frames": 46620,
+      "kills": 159,
+      "shots": 7942,
+      "closed": 0
+    }
+  ]
+}
